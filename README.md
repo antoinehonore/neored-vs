@@ -1,10 +1,13 @@
 # Vital signs analysis repository of the NeoRED project
 
 ## Requirements
-- make sure to extract the library for numerical analysis
+
+- The analysis is partly based on the `palm-alpha119` library: ![download instructions](https://fsl.fmrib.ox.ac.uk/fsl/docs/statistics/palm/user_guide.html#downloading-and-installing-palm)
+- Make sure to extract the library files in a location that is accessible to Matlab, e.g. 
 ```bash
+mkdir -p lib/palm
 cd lib/palm
-tar -xf palm/palm-alpha119.tar.gz
+tar -xf palm-alpha119.tar.gz
 ```
 
 - Create folders for data and results:
@@ -12,6 +15,9 @@ tar -xf palm/palm-alpha119.tar.gz
 mkdir data preprocessed results
 ```
 
+## Running the Analysis
+
+The analysis is tun from the `torun.m` script.
 
 ## Contributors
 
