@@ -23,7 +23,7 @@ cluster_analysis = true;
 
 [ret, name] = system('hostname');
 name = strip(name);
-if strcmp(name, _HOSTNAME_)
+if strcmp(name, '_HOSTNAME_')
     addpath('lib/palm/palm-alpha119/')
     dataset_label = 'Stockholm';
 end
