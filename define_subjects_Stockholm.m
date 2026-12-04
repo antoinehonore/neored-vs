@@ -1,16 +1,6 @@
-% Defines the Oxford participants from the transfusion project that should 
+% Defines the Stockholm participants from the transfusion project that should 
 % be analysed. Note that the base_folder should likely be changed.
 %
-%
-% See also MOVING_AVERAGE, TIME_LOCK_DATA, PLOT_VITAL_SIGNS, CHECK_SIGNALS,
-%          FIND_RESPONDERS
-% ________________________________________________________________________
-%
-% This file is released under the terms of the GNU General Public License,
-% version 3. See http://www.gnu.org/licenses/gpl.html
-%
-%                                           (c) Coen Zandvoort, 2024
-% ________________________________________________________________________
 
 
 % get info on infants and recordings
